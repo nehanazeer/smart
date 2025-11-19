@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+pillow
+opencv-python
+numpy
+scipy
+librosa
+supabase-py
+watchdog
+pydantic
+python-dotenv
+vaderSentiment
+mtcnn
+torch
+facenet-pytorch
